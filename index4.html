@@ -1,0 +1,118 @@
+<html>
+<head>
+<title>My Website</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    height: 100vh;
+    padding: 10px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header header header header"
+      "sidebar hero hero hero"
+      "sidebar card1 card2 card3"
+      "footer footer footer footer";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    gap: 8px;
+    background-color: rgb(5, 48, 74);
+    padding: 8px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .container div {
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    overflow-y: auto;
+  }
+
+  .header {
+    grid-area: header;
+  }
+
+  .sidebar {
+    grid-area: sidebar;
+    gap: 12px;
+  }
+
+  .hero {
+    grid-area: hero;
+  }
+
+  .card1 {
+    grid-area: card1;
+  }
+
+  .card2 {
+    grid-area: card2;
+  }
+
+  .card3 {
+    grid-area: card3;
+  }
+
+  .footer {
+    grid-area: footer;
+  }
+
+  .sidebar img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 6px;
+    object-fit: contain;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <p>Ratatouille</p>
+      <a href="index.html">Fun facts</a>
+    <a href="index2.html">Recipe</a>
+    <a href="index3.html">Important characters</a>
+    <a href="index4.html">Why you should watch</a>
+  </div>
+
+  <div class="sidebar">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzIoKdXz8RZEvwbFvG0MinYg58b4zqfjasx3lbVY_tkA&s=10">
+  </div>
+
+  <div class="hero">
+   <p>THREE REASONS TO WATCH THE MOVIE</p>
+  </div>
+
+  <div class="card1">
+    <p>Mouthwatering animation: Pixar's animators spent weeks studying real Parisian restaurants and shadowing professional chefs to render ingredients, bubbling sauces, and rising steam so realistically that you will practically smell the food through the screen.</p>
+  </div>
+
+  <div class="card2">
+    <p>An inspiring, heartfelt message: Beneath its slapstick comedy, the movie tells a deeply moving story about passion overcoming prejudice, proving that genuine artistry and greatness can come from the most unexpected places—even a sewer rat in Paris.</p>
+  </div>
+
+  <div class="card3">
+    <p> Unforgettable, sharply written characters: From Remy's passionate culinary obsession and Linguini's endearing physical comedy to Colette's fierce kitchen grit and Anton Ego's dramatic, scene-stealing food critique, every character brings genuine warmth and wit.</p>
+  </div>
+
+  <div class="footer">
+   <p>━━━━━━━━━━━━━━━ ✦ Ｅ Ｎ Ｄ     Ｏ Ｆ     Ｐ Ａ Ｇ Ｅ ✦ ━━━━━━━━━━━━━━━
+</p>
+  </div>
+</div>
+
+</body>
+</html>

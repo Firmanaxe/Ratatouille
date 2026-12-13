@@ -1,0 +1,126 @@
+<html>
+<head>
+<title>My Website</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    height: 100vh;
+    padding: 10px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header header header header"
+      "sidebar hero hero hero"
+      "sidebar card1 card2 card3"
+      "footer footer footer footer";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    gap: 8px;
+    background-color: rgb(5, 48, 74);
+    padding: 8px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .container div {
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    overflow-y: auto;
+  }
+
+  .header {
+    grid-area: header;
+  }
+
+  .sidebar {
+    grid-area: sidebar;
+    gap: 12px;
+  }
+
+  .hero {
+    grid-area: hero;
+  }
+
+  .card1 {
+    grid-area: card1;
+  }
+
+  .card2 {
+    grid-area: card2;
+  }
+
+  .card3 {
+    grid-area: card3;
+  }
+
+  .card1, .card2, .card3 {
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .card1 img, .card2 img, .card3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .footer {
+    grid-area: footer;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <p>Ratatouille</p>
+      <a href="index.html">Fun facts</a>
+    <a href="index2.html">Recipe</a>
+    <a href="index3.html">Important characters</a>
+    <a href="index4.html">Why you should watch</a>
+  </div>
+
+  <div class="sidebar">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh0vj7SH41tF-RtQY5CmAFsWHkrpvIZbvnblwobm4jlQ&s">
+  </div>
+
+  <div class="hero">
+   <p>• Remy (The Rat): A bright, ambitious rat with an extraordinary sense of smell and taste who dreams of becoming a fine-dining chef in Paris instead of scavenging garbage like his colony.
+• Alfredo Linguini (The Human Partner): A shy, clumsy garbage boy at Gusteau's restaurant who teams up with Remy, acting as the human "body" while Remy guides his cooking from under his chef's hat.
+• Anton Ego (The Critic): A feared, snobbish Parisian food critic whose harsh review once ruined Gusteau's reputation, though one bite of Remy's cooking reminds him of his childhood and softens his heart.
+</p>
+    
+  </div>
+
+  <div class="card1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvdeI44cnKQVAwklUHQZ1unwn7m2z6kdNhdsNETW0YIg&s=10">
+  </div>
+
+  <div class="card2">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXeb_Vwy6xdqzIdtDG5B_xjIqwz6E5ZR435aHMftG2Dw&s=10">
+  </div>
+
+  <div class="card3">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMG502xcYGpmxzgrEk5VLkjZ7XGnAbkl25gsJnpNB2wQ&s=10">
+  </div>
+
+  <div class="footer">
+    <p>━━━━━━━━━━━━━━━ ✦ Ｅ Ｎ Ｄ     Ｏ Ｆ     Ｐ Ａ Ｇ Ｅ ✦ ━━━━━━━━━━━━━━━</p>
+  </div>
+</div>
+
+</body>
+</html>
